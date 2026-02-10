@@ -1,0 +1,160 @@
+{
+  "book_id": "feminist_wave_magical_realism_class_struggle",
+  "title": "The Gulp of Salt Lane",
+  "tagline": "A house that feeds on labor, a girl who learns to feed it justice.",
+  "target_words": 70000,
+  "actual_words": 64539,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Consumption of Labor",
+    "Inherited & Practical Magic",
+    "Domestic Haunting as Economic Oppression",
+    "Weaving Community as Resistance"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Hungry House",
+      "words": 2689
+    },
+    {
+      "ch": 2,
+      "title": "The Midden Heap",
+      "words": 2690
+    },
+    {
+      "ch": 3,
+      "title": "The Honest Patch",
+      "words": 2690
+    },
+    {
+      "ch": 4,
+      "title": "The First Lesson",
+      "words": 2690
+    },
+    {
+      "ch": 5,
+      "title": "The Knot of Longing",
+      "words": 2690
+    },
+    {
+      "ch": 6,
+      "title": "The Price of Quiet",
+      "words": 2690
+    },
+    {
+      "ch": 7,
+      "title": "The Weaver's Mark",
+      "words": 2690
+    },
+    {
+      "ch": 8,
+      "title": "The Sail of Sighs",
+      "words": 2690
+    },
+    {
+      "ch": 9,
+      "title": "The Council of Cats",
+      "words": 2690
+    },
+    {
+      "ch": 10,
+      "title": "The Taste of Time",
+      "words": 2690
+    },
+    {
+      "ch": 11,
+      "title": "The Other Eye",
+      "words": 2690
+    },
+    {
+      "ch": 12,
+      "title": "The Unraveling",
+      "words": 2690
+    },
+    {
+      "ch": 13,
+      "title": "The Strike of Things",
+      "words": 2690
+    },
+    {
+      "ch": 14,
+      "title": "The Landlord's Shadow",
+      "words": 2690
+    },
+    {
+      "ch": 15,
+      "title": "The Net of Stories",
+      "words": 2690
+    },
+    {
+      "ch": 16,
+      "title": "The Feast of Frayed Edges",
+      "words": 2690
+    },
+    {
+      "ch": 17,
+      "title": "The Hollow Charter",
+      "words": 2690
+    },
+    {
+      "ch": 18,
+      "title": "The Tide of Women",
+      "words": 2690
+    },
+    {
+      "ch": 19,
+      "title": "The Bargain with Bricks",
+      "words": 2690
+    },
+    {
+      "ch": 20,
+      "title": "The Unmaking of Appetite",
+      "words": 2690
+    },
+    {
+      "ch": 21,
+      "title": "The New Hunger",
+      "words": 2690
+    },
+    {
+      "ch": 22,
+      "title": "The Weft of Power",
+      "words": 2690
+    },
+    {
+      "ch": 23,
+      "title": "The Last Gulp",
+      "words": 2690
+    },
+    {
+      "ch": 24,
+      "title": "The House That Sang",
+      "words": 2689
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a common household object in your own home 'goes on strike' and refuses to function, demanding recognition for its labor.",
+      "Create a character profile for a member of the 'Council of Cats' that rules the harbor's hidden economy. What is their grievance and their power?",
+      "Draft a 'Hunger Manifesto' from the perspective of the house on Salt Lane. What does it truly crave, and what does it reject?",
+      "Imagine a 'Midden Heap' for digital labor—a place where discarded clicks, abandoned drafts, and deleted data accumulate. Describe what magic grows there."
+    ],
+    "technical": [
+      "Build a 'Gulp Simulator'—a web toy where users 'feed' a virtual house with objects and watch it consume the 'labor value' embedded in them.",
+      "Create a data visualization mapping the 'metabolic rate' of the house—charting what it consumes against the family's income, health, and emotional state."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Ursula K. Le Guin",
+      "Katherine Dunn",
+      "Marge Piercy",
+      "Ben Okri"
+    ]
+  },
+  "cover_prompt": "A determined young woman with work-worn hands meticulously weaves a complex, glowing thread into the fabric of a worn, Victorian-era house dress, the thread pulsing with a soft, magical light that seems to stitch the very air, [Detailed Scene & Context: set within the oppressive, shadowy kitchen of a sentient, Victorian terraced house on Salt Lane; the walls are stained with the residue of decades of labor, and spectral, faintly visible hands of previous residents repeat endless chores in the background, while through a grimy window, a tight-knit community is seen gathering in the foggy lane outside, holding their own sources of light], [Artistic Style & Medium: in the atmospheric style of Remedios Varo and Anna Dittmann, blending meticulous magical realism with ethereal digital painting, where domestic details become arcane symbols and light is both texture and emotion], [Composition & Camera: book cover framing, a centered and intimate composition that feels like a sacred vignette, using a dramatic low-angle shot looking up at the woman as she works, emphasizing her agency against the towering, consuming architecture], [Lighting & Color Palette: dramatic chiaroscuro lighting where the only true light sources are the magical thread and the community's lanterns outside, cutting through deep shadows; a color palette of desaturated sea greens, murky teals, and damp stone grays, contrasted with warm, defiant golds and amber glows], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
